@@ -1,0 +1,123 @@
+{
+  "flights": [
+    {
+      "id": "F001",
+      "airline": "IndiGo",
+      "origin": "DEL",
+      "destination": "BOM",
+      "date": "2025-09-04",
+      "dep": "08:10",
+      "arr": "10:20",
+      "price": 5600,
+      "seats": 9
+    },
+    {
+      "id": "F002",
+      "airline": "Air India",
+      "origin": "DEL",
+      "destination": "BLR",
+      "date": "2025-09-05",
+      "dep": "12:30",
+      "arr": "15:00",
+      "price": 7200,
+      "seats": 6
+    },
+    {
+      "id": "F003",
+      "airline": "Vistara",
+      "origin": "BLR",
+      "destination": "DEL",
+      "date": "2025-09-07",
+      "dep": "19:15",
+      "arr": "21:45",
+      "price": 6800,
+      "seats": 5
+    },
+    {
+      "id": "F004",
+      "airline": "SpiceJet",
+      "origin": "MAA",
+      "destination": "HYD",
+      "date": "2025-09-03",
+      "dep": "06:40",
+      "arr": "07:55",
+      "price": 3800,
+      "seats": 12
+    },
+    {
+      "id": "F005",
+      "airline": "IndiGo",
+      "origin": "BOM",
+      "destination": "GOI",
+      "date": "2025-09-09",
+      "dep": "10:00",
+      "arr": "11:10",
+      "price": 4200,
+      "seats": 8
+    },
+    {
+      "id": "F006",
+      "airline": "Air India",
+      "origin": "DEL",
+      "destination": "DXB",
+      "date": "2025-09-12",
+      "dep": "09:00",
+      "arr": "11:30",
+      "price": 24500,
+      "seats": 4
+    },
+    {
+      "id": "F007",
+      "airline": "Vistara",
+      "origin": "BOM",
+      "destination": "DEL",
+      "date": "2025-09-06",
+      "dep": "17:00",
+      "arr": "19:10",
+      "price": 6100,
+      "seats": 7
+    }
+  ],
+  "hotels": [
+    {
+      "id": "H001",
+      "city": "Mumbai",
+      "name": "Sea Breeze Hotel",
+      "stars": 4,
+      "price_per_night": 4200,
+      "rooms_available": 7
+    },
+    {
+      "id": "H002",
+      "city": "Delhi",
+      "name": "Capital Stay Inn",
+      "stars": 3,
+      "price_per_night": 2600,
+      "rooms_available": 12
+    },
+    {
+      "id": "H003",
+      "city": "Bengaluru",
+      "name": "Tech Park Suites",
+      "stars": 5,
+      "price_per_night": 6800,
+      "rooms_available": 5
+    },
+    {
+      "id": "H004",
+      "city": "Chennai",
+      "name": "Marina Bay Rooms",
+      "stars": 4,
+      "price_per_night": 3900,
+      "rooms_available": 9
+    },
+    {
+      "id": "H005",
+      "city": "Goa",
+      "name": "Palolem Retreat",
+      "stars": 4,
+      "price_per_night": 5200,
+      "rooms_available": 6
+    }
+  ]
+}
